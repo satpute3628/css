@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo1</title>
+   <style>
+    .box{
+        height: 600px;
+        width: 100%;
+        border: 2px solid black;
+        position: relative;
+       background: linear-gradient(to bottom, skyblue 80%, black 80%);
+
+  
+}
+img{
+    height: 300px;
+    width: 300px;
+    position: absolute;
+    top: 250px;
+    left: 0%;
+    transition: 10s;
+}
+.box:hover img{
+    transform:translateX(900px);
+}
+    
+   </style>
+</head>
+<body>
+  <div class="box">
+    <img src="cycle.png" alt="">
+    
+  </div>
+</body>
+</html>
